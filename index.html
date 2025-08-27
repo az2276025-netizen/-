@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>نصائح ألعاب</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      background: #f0f0f0;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      font-size: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .grid img {
+      width: 100%;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .grid img:hover {
+      transform: scale(1.05);
+    }
+    .tip-page {
+      display: none;
+      padding: 40px;
+    }
+    .tip-text {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+    .back-btn {
+      padding: 10px 20px;
+      background: #222;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>🎮 نصائح ألعاب</header>
+
+  <!-- الصفحة الرئيسية -->
+  <div id="home" class="grid">
+    <img src="https://picsum.photos/id/1011/300/200" onclick="openTip('t1')" alt="نصيحة 1">
+    <img src="https://picsum.photos/id/1012/300/200" onclick="openTip('t2')" alt="نصيحة 2">
+    <img src="https://picsum.photos/id/1013/300/200" onclick="openTip('t3')" alt="نصيحة 3">
+    <img src="https://picsum.photos/id/1014/300/200" onclick="openTip('t4')" alt="نصيحة 4">
+    <img src="https://picsum.photos/id/1015/300/200" onclick="openTip('t5')" alt="نصيحة 5">
+    <img src="https://picsum.photos/id/1016/300/200" onclick="openTip('t6')" alt="نصيحة 6">
+    <img src="https://picsum.photos/id/1018/300/200" onclick="openTip('t7')" alt="نصيحة 7">
+    <img src="https://picsum.photos/id/1020/300/200" onclick="openTip('t8')" alt="نصيحة 8">
+    <img src="https://picsum.photos/id/1021/300/200" onclick="openTip('t9')" alt="نصيحة 9">
+    <img src="https://picsum.photos/id/1022/300/200" onclick="openTip('t10')" alt="نصيحة 10">
+  </div>
+
+  <!-- الصفحات -->
+  <div id="t1" class="tip-page">
+    <div class="tip-text">🔥 "درب نفسك يومياً على التحكم في الأزرار حتى تصير أسرع في اللعب."</div>
+    <button class="back-btn" onclick="goHome()">رجوع</button>
+  </div>
+
+  <div id="t2" class="tip-page">
+    <div class="tip-text">💡 "شوف إعدادات اللعبة وعدّل الحساسية (sensitivity) باش تناسبك."</div>
+    <button class="back-btn" onclick="goHome()">رجوع</button>
+  </div>
+
+  <div id="t3" class="tip-page">
+    <div class="tip-text">🎯 "تعلم الخرائط مليح، المعرفة بالمكان تعطيك أفضلية على الخصوم."</div>
+    <button class="back-btn" onclick="goHome()">رجوع</button>
+  </div>
+
+  <div id="t4" class="tip-page">
+    <div class="tip-text">⚡ "ما تلعبش وحدك بزاف، جرّب اللعب مع فريق باش تتعلم التعاون."</div>
+    <button class="back-btn" onclick="goHome()">رجوع</button>
+  </div>
+
+  <div id="t5" class="tip-page">
+    <div class="tip-text">🛡️ "خلي بالك من الموارد: ذخيرة، صحة، درع… ما تستهلكش بزاف بلا داعي."</div>
+    <button class="back-btn" onclick="goHome()">رجوع</button>
+  </div>
+
+  <div id="t6" class="tip-page">
+    <div class="tip-text">🔊 "استعمل السماعات، الصوت في الألعاب يعاونك بزاف باش تحدد مكان العدو."</div>
+    <button class="back-btn" onclick="goHome()">رجوع</button>
+  </div>
+
+  <div id="t7" class="tip-page">
+    <div class="tip-text">🏆 "تفرج على محترفين يلعبو نفس اللعبة وتعلم من استراتيجياتهم."</div>
+    <button class="back-btn" onclick="goHome()">رجوع</button>
+  </div>
+
+  <div id="t8" class="tip-page">
+    <div class="tip-text">💪 "خلي عندك صبر، الخسارة جزء من التعلم وما تعنيش الفشل."</div>
+    <button class="back-btn" onclick="goHome()">رجوع</button>
+  </div>
+
+  <div id="t9" class="tip-page">
+    <div class="tip-text">🕹️ "ركز على لعبة وحدة باش تطور مستواك بدل ما تضيع وقتك في عشرة."</div>
+    <button class="back-btn" onclick="goHome()">رجوع</button>
+  </div>
+
+  <div id="t10" class="tip-page">
+    <div class="tip-text">🔥 "حافظ على توازن بين اللعب والراحة، عقلك لازم يكون مركز باش تربح."</div>
+    <button class="back-btn" onclick="goHome()">رجوع</button>
+  </div>
+
+  <script>
+    function openTip(id) {
+      document.getElementById("home").style.display = "none";
+      document.querySelectorAll(".tip-page").forEach(page => page.style.display = "none");
+      document.getElementById(id).style.display = "block";
+    }
+    function goHome() {
+      document.querySelectorAll(".tip-page").forEach(page => page.style.display = "none");
+      document.getElementById("home").style.display = "grid";
+    }
+  </script>
+</body>
+</html>
